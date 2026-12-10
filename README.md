@@ -1,6 +1,6 @@
 Mehmet Arda Türk
 ----------------------------------------------------------
-Welcome to my professional portfolio. I am an engineering student specializing in mechatronics and robotics.
+Welcome to my professional portfolio. I am an mechanical engineering student specializing in mechatronics and robotics.
 
 Education
 ----------------------------------------------------------
